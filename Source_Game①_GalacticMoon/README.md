@@ -11,7 +11,7 @@
 
 | ファイル | 内容 |
 | --- | --- |
-| [BHOrbitPlayerComponent](Source＿Portfolio/Source_Game①_GalacticMoon/SpaceShooting/BHOrbitPlayerComponent.cpp) | ブラックホール周辺の軌道を、固定タイムステップとRK4で計算 |
+| [BHOrbitPlayerComponent](Source_Portfolio/Source_Game①_GalacticMoon/SpaceShooting/BHOrbitPlayerComponent.cpp) | ブラックホール周辺の軌道を、固定タイムステップとRK4で計算 |
 | [BlackHoleComponent](Source_Game①_GalacticMoon/SpaceShooting/BlackHoleComponent.cpp) | 相対論的な補正を含む加速度の計算 |
 | [GravityPawnMovement](Source_Game①_GalacticMoon/SpaceShooting/GravityPawnMovement.cpp) | 標準の移動処理を拡張し、移動の計算前に惑星の重力を加える |
 | [AsteroidSpawner](Source_Game①_GalacticMoon/SpaceShooting/AsteroidSpawner.cpp) | Instanced Static Meshによる大量の障害物の配置と管理 |
